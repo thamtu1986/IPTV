@@ -1,8 +1,11 @@
 #EXTM3U
-# Source: thamtu1986/IPTV nonload.m3u | cleaned + Taiwan 80-90 split from HONGKONG-CHINA
-# Order: LIVE → HONGKONG Cat.III → Taiwan 80-90 → other groups
+# Source: thamtu1986/IPTV nonload.m3u
+# Deep check HONGKONG/Taiwan/LIVE:
+#   HONGKONG Cat.III: 5/5 HTTP 200
+#   Taiwan 80-90: 164 OK + 19 SOFT yzzy.play-cdn* 403 (kept, geo)
+#   LIVE: removed live.redtraffic.xyz (timeout); kept glassx42 (user OK), adultiptv, fasterwebtv, mycamtv, redtraffic.net, EU IPs
+#   Also removed: ostroeporno.com, w9n76.cdnedge.live
 
-# ========== 1. LIVE Adult ==========
 #EXTINF:-1 group-title="Live Adult / Kênh live adult",Anal | Anal
 http://cdn.adultiptv.net/anal.m3u8
 #EXTINF:-1 group-title="Live Adult / Kênh live adult",Asian | Châu Á
@@ -99,36 +102,6 @@ https://fasterwebtv.com/russian.m3u8
 https://fasterwebtv.com/teen.m3u8
 #EXTINF:-1 group-title="Live Adult / Kênh live adult",Threesome | Ba người [backup 1 · fasterwebtv.com]
 https://fasterwebtv.com/threesome.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",Anal | Anal [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/anal.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",Big Ass | Mông to [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/bigass.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",Big Dick | Big Dick [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/bigdick.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",Big Tits | Ngực to [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/bigtits.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",Blowjob | Blowjob [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/blowjob.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",Fetish | Fetish [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/fetish.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",Hardcore | Hardcore [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/hardcore.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",Interracial | Interracial [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/interracial.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",Latina | Latina [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/latina.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",Live Cams | Cam trực tiếp [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/livecams.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",MILF | MILF [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/milf.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",POV | POV [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/pov.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",Pornstar | Pornstar [backup 1 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/pornstar.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",Teen | Teen [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/teen.m3u8
-#EXTINF:-1 group-title="Live Adult / Kênh live adult",Threesome | Ba người [backup 2 · live.redtraffic.xyz]
-https://live.redtraffic.xyz/threesome.m3u8
 #EXTINF:-1 group-title="Live Adult / Kênh live adult",Gangbang | Gangbang [backup 2 · live.redtraffic.net]
 https://live.redtraffic.net/gangbang.m3u8
 #EXTINF:-1 group-title="Live Adult / Kênh live adult",Woman | Woman
@@ -1965,20 +1938,16 @@ https://yzzy.play-cdn14.com/20230606/24686_bd8fda94/index.m3u8
 https://yzzy.play-cdn14.com/20230607/24867_f55d7dff/index.m3u8
 #EXTINF:-1 group-title="Adult European",温迪 | Adult / Người lớn
 https://yzzy.play-cdn14.com/20230606/24737_6df1ec26/index.m3u8
-
-# ========== 2. HONGKONG / Cat.III ==========
 #EXTINF:-1 group-title="HONGKONG / Cat.III",大内密探之零零性性 | Yu Pui Tsuen III 1996 / Nhục Bồ Đoàn 3
 https://jpzy01.com/20240514/EK0sDhFi/index.m3u8
 #EXTINF:-1 group-title="HONGKONG / Cat.III",情人别为我哭泣 | Cheeky 2000 / Tình Nhân Đừng Khóc Vì Tôi
 https://lsbbf1.com/20230919/DacOtLAk/index.m3u8
 #EXTINF:-1 group-title="HONGKONG / Cat.III",金瓶梅 | Jin Ping Mei 2008 / Kim Bình Mai
 https://t.doruo.cn/16Dz24XYI
-
 #EXTINF:-1 group-title="HONGKONG / Cat.III",玉蒲团之偷情宝鉴 | HONGKONG / Cat.III
 https://sex8sex811.com/20250726/gyeUh9IH/3000kb/hls/index.m3u8
 #EXTINF:-1 group-title="HONGKONG / Cat.III",聊斋艳谭1艳魔大战 | HONGKONG / Cat.III
 https://www.bfbfhao.com/20200705/JGbeLEEV/index.m3u8
-# ========== 3. 台湾 80-90 / Taiwan vintage adult ==========
 #EXTINF:-1 group-title="台湾 80-90 / Taiwan vintage adult",一代女皇艳史 | The Scandalous History of the Empress 1982 / Nhất Đại Nữ Hoàng Diễm Sử
 https://yzzy.play-cdn14.com/20230701/27939_9d97b25e/index.m3u8
 #EXTINF:-1 group-title="台湾 80-90 / Taiwan vintage adult",丛林快乐女 | Happy Jungle Girl 1988 / Tùng Lâm Khoái Hoạt Nữ
@@ -2075,7 +2044,6 @@ https://jpzy01.com/20230623/EExWo3QZ/index.m3u8
 https://vod12.xmyysw.com/20230926/4aLqNeMg/index.m3u8
 #EXTINF:-1 group-title="台湾 80-90 / Taiwan vintage adult",七仙女思春 | Seven Fairies in Spring / Thất tiên nữ tư xuân
 https://www.ajeee.com/play/209088-1-1.html
-
 #EXTINF:-1 group-title="台湾 80-90 / Taiwan vintage adult",中国女孩的后台裸照 | Taiwan 80-90 / Đài Loan 80-90
 http://1244.vod.adultiptv.net/ph57c46d6c4cbde/play.m3u8
 #EXTINF:-1 group-title="台湾 80-90 / Taiwan vintage adult",欲望之音 | Taiwan 80-90 / Đài Loan 80-90
@@ -2114,11 +2082,8 @@ https://jpzy01.com/20240617/Qd37CNBE/index.m3u8?t=1764511768674
 https://vip2.bfbfhao.com/20210804/cSob3iZH/index.m3u8?t=1764512218153
 #EXTINF:-1 group-title="台湾 80-90 / Taiwan vintage adult",极欲燃烧 | Taiwan 80-90 / Đài Loan 80-90
 https://vip2.bfbfhao.com/20210804/AtIQMhnH/index.m3u8?t=1765003494739
-# ========== 4. Adult VOD (từ HONGKONG-CHINA) ==========
 #EXTINF:-1 group-title="Adult VOD / Phim người lớn",香港十大女神早期三级漏点真枪实弹大合集 | Domestic new / Phim mới nội địa
 https://t0.97img.com/a1000602/a.m3u8
-
-# ========== 5. VOD / Other groups ==========
 #EXTINF:-1 group-title="Unknow VOD (FILES)",doch_krestnogo_ottsa__s_russkimi_subtitrami
 https://video1.tizam.cc/files/2421970/doch_krestnogo_ottsa__s_russkimi_subtitrami.mp4
 #EXTINF:-1 group-title="Unknow VOD (FILES)",9_1_2_weeks._xxx_version
@@ -3649,38 +3614,6 @@ https://t0.97img.com/a145/a.m3u8
 https://t0.97img.com/a108/a.m3u8
 #EXTINF:-1 group-title="Unknow VOD",韩国三级片家庭教师与色欲熏心的家人 | Domestic new / Phim mới nội địa
 https://t0.97img.com/a1001778/a.m3u8
-#EXTINF:-1 group-title="Unknow VOD",Student_razdvigaet_nozhki_hudoj_shlyushki_i_pihaet_v_nee_tverdyj_hren
-http://ostroeporno.com/files/Student_razdvigaet_nozhki_hudoj_shlyushki_i_pihaet_v_nee_tverdyj_hren_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Kachok_vozle_bassejna_stavit_rakom_blondinku_i_grubo_trahaet_ee_v_popku
-http://ostroeporno.com/files/Kachok_vozle_bassejna_stavit_rakom_blondinku_i_grubo_trahaet_ee_v_popku_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Zagorelaya_bryunetka_poluchaet_v_analqnoe_otverstie_tolstyj_huj_soseda
-http://ostroeporno.com/files/Zagorelaya_bryunetka_poluchaet_v_analqnoe_otverstie_tolstyj_huj_soseda_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Dve_studentki_soblaznili_atleta_i_dali_emu_v_pisechki_v_gostinoj_komnate
-http://ostroeporno.com/files/Dve_studentki_soblaznili_atleta_i_dali_emu_v_pisechki_v_gostinoj_komnate_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Bryunetke_ponravilosq_vpuskatq_zdorovennyj_huj_vnutrq_analqnoj_dyrochki
-http://ostroeporno.com/files/Bryunetke_ponravilosq_vpuskatq_zdorovennyj_huj_vnutrq_analqnoj_dyrochki_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Strastnaya_parochka_ebetsya_na_polu_komnaty_i_odnovremenno_konchaet
-http://ostroeporno.com/files/Strastnaya_parochka_ebetsya_na_polu_komnaty_i_odnovremenno_konchaet_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Latinos_zhestko_postavil_beluyu_shlyushku_rakom_i_proshelsya_chlenom_po_ee_anusu
-http://ostroeporno.com/files/Latinos_zhestko_postavil_beluyu_shlyushku_rakom_i_proshelsya_chlenom_po_ee_anusu_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Bryunetka_staratelqno_dovodit_do_semyaizverzheniya_luchshego_druga_v_spalqn
-http://ostroeporno.com/files/Bryunetka_staratelqno_dovodit_do_semyaizverzheniya_luchshego_druga_v_spalqne_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Sportsmen_zhestko_ebetsya_s_sisyastoj_milfoj_i_konchaet_ej_pryamo_v_gorlo
-http://ostroeporno.com/files/Sportsmen_zhestko_ebetsya_s_sisyastoj_milfoj_i_konchaet_ej_pryamo_v_gorlo_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Kudryavaya_devushka_trahaetsya_na_sobesedovanii_s_zrelym_muzhchinoj
-http://ostroeporno.com/files/Kudryavaya_devushka_trahaetsya_na_sobesedovanii_s_zrelym_muzhchinoj_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Pacan_poluchaet_ot_hudoj_devushki_krasivyj_utrennij_trah_i_konchaet_v_nee
-http://ostroeporno.com/files/Pacan_poluchaet_ot_hudoj_devushki_krasivyj_utrennij_trah_i_konchaet_v_nee_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Brutal_dolbitsya_v_pizdenku_so_strptizershej_v_nochnom_zavedenii
-http://ostroeporno.com/files/Brutal_dolbitsya_v_pizdenku_so_strptizershej_v_nochnom_zavedenii_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Simpatyaga_breet_kisku_grudastoj_tyolochke_i_zhyostko_ee_trahaet
-http://ostroeporno.com/files/Simpatyaga_breet_kisku_grudastoj_tyolochke_i_zhyostko_ee_trahaet_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Goryachij_temnokozhij_parenq_zhyostko_nasadil_moloduyu_krasivuyu_bryunetku_na_glazah_u_eyo_papashi
-http://ostroeporno.com/files/Goryachij_temnokozhij_parenq_zhyostko_nasadil_moloduyu_krasivuyu_bryunetku_na_glazah_u_eyo_papashi_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Macho_vyeebal_shikarnuyu_gornichnuyu_v_chulkah,_predvaritelqno_otlizav_eyo_kisku
-http://ostroeporno.com/files/Macho_vyeebal_shikarnuyu_gornichnuyu_v_chulkah,_predvaritelqno_otlizav_eyo_kisku_original.mp4
-#EXTINF:-1 group-title="Unknow VOD",Bojfrend_ottrahal_shikarnuyu_blondinku_s_tatuirovkoj_na_popke
-http://ostroeporno.com/files/Bojfrend_ottrahal_shikarnuyu_blondinku_s_tatuirovkoj_na_popke_original.mp4
 #EXTINF:-1 group-title="Tiny 4K",Tiny 4k chloeamour022714
 http://videos.galleries.pornpros.com/galleries.tiny4k.com/htdocs/fb01/fb01_chloeamour022714/content/vid01.mp4
 #EXTINF:-1 group-title="Tiny 4K",Tiny 4k avataylor_emmastoned032514
@@ -50381,14 +50314,6 @@ https://vip1.fhbf9.com/20210123/CgfoZXlj/index.m3u8
 https://vip1.fhbf9.com/20210218/ERuneDrj/index.m3u8
 #EXTINF:-1 group-title="日韩 / JP-KR",～豪快潮吹き～ | Adult / Người lớn
 https://vip1.fhbf9.com/20210615/OR7l5Kvw/index.m3u8
-#EXTINF:-1 group-title="果凍傳媒 / Jelly Media",傳媒06 | Jelly Media / Quả Đông Media
-https://w9n76.cdnedge.live/file/avple-images/hls/62edea35afca094a62fd4d4d/playlist.m3u8
-#EXTINF:-1 group-title="果凍傳媒 / Jelly Media",傳媒12 | Jelly Media / Quả Đông Media
-https://w9n76.cdnedge.live/file/avple-images/hls/62ed4391afca094a62fd4d48/playlist.m3u8
-#EXTINF:-1 group-title="果凍傳媒 / Jelly Media",傳媒18 | Jelly Media / Quả Đông Media
-https://w9n76.cdnedge.live/file/avple-images/hls/62ec230f5049f024f6e44969/playlist.m3u8
-#EXTINF:-1 group-title="果凍傳媒 / Jelly Media",傳媒40 | Jelly Media / Quả Đông Media
-https://w9n76.cdnedge.live/file/avple-images/hls/62ec01d31eba2a19acd4b26a/playlist.m3u8
 #EXTINF:-1 group-title="斯巴達克斯 / Spartacus Adult",斯巴達克斯第一季1 | Adult / Người lớn
 https://wjm.eny7kg.com/decry/vd/20250525/NDIzNTQ4MTQ4OTM/052638/1920_1080/aac/h264/hls/decrypt/index.m3u8
 #EXTINF:-1 group-title="斯巴達克斯 / Spartacus Adult",斯巴達克斯第一季10 | Adult / Người lớn
